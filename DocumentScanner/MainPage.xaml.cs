@@ -15,6 +15,7 @@ namespace DocumentScanner
 
         private async void OnCaptureClicked(object? sender, EventArgs e)
         {
+
             var services = IPlatformApplication.Current!.Services;
             var capture = services.GetRequiredService<ICaptureService>();
             var storage = services.GetRequiredService<IDocumentStorage>();
